@@ -1,0 +1,14 @@
+from app.routes.auth import router as auth_router
+from app.routes.events import router as events_router
+from app.routes.sessions import router as sessions_router
+from app.routes.tickets import router as tickets_router
+from app.routes.polls import router as polls_router
+from app.routes.venues import router as venues_router
+from app.routes.badges import router as badges_router
+from app.routes.billing import router as billing_router
+from app.routes.analytics import router as analytics_router
+from app.routes.networking import router as networking_router
+from app.routes.admin import router as admin_router
+from app.routes.ai import router as ai_router
+from app.routes.uploads import router as uploads_router
+from app.routes.users import router as users_router
